@@ -1,0 +1,19 @@
+html , body {
+  box-sizing: border-box;
+  margin:0;
+  padding:0;
+}
+:root{
+  --box-shadow-default:rgba(0,0,0,.7);
+}
+button,
+a
+{
+  cursor: pointer;
+}
+p,
+span
+{
+  padding:0;
+  margin: 0;
+}

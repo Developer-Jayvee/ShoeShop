@@ -1,0 +1,9 @@
+main{
+    margin-top: 50px !important;
+    padding:50px;
+}
+.item-list{
+    display:grid;
+    grid-template-columns: repeat(auto-fit , minmax(240px,300px));
+    gap:50px;
+}
